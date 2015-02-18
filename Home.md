@@ -3,6 +3,6 @@
 
 Resources
 --
-API Reference
-[NPM package](https://www.npmjs.com/package/diffract)
+* API Reference
+* [NPM package](https://www.npmjs.com/package/diffract)
  
